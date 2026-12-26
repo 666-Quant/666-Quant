@@ -1,5 +1,16 @@
 <div align="center">
-  <img src="assets/banner-smoke.png" alt="İtz4larp — quant developer" width="100%">
+  <strong>Banner fotoğraf seçenekleri — 01–05</strong><br>
+  <sub>Beğendiğin numarayı seç; sadece o fotoğraf kalıcı banner olur.</sub>
+  <p><strong>01 · Ink Smoke</strong><br>
+  <img src="assets/banner-options/photo-01-ink-smoke.png" alt="Banner 01 — Ink Smoke" width="100%"></p>
+  <p><strong>02 · Frosted Glass</strong><br>
+  <img src="assets/banner-options/photo-02-frosted-glass.png" alt="Banner 02 — Frosted Glass" width="100%"></p>
+  <p><strong>03 · Liquid Chrome</strong><br>
+  <img src="assets/banner-options/photo-03-liquid-chrome.png" alt="Banner 03 — Liquid Chrome" width="100%"></p>
+  <p><strong>04 · Glass Prism</strong><br>
+  <img src="assets/banner-options/photo-04-glass-prism.png" alt="Banner 04 — Glass Prism" width="100%"></p>
+  <p><strong>05 · Depth Landscape</strong><br>
+  <img src="assets/banner-options/photo-05-depth-landscape.png" alt="Banner 05 — Depth Landscape" width="100%"></p>
 </div>
 
 ### About
