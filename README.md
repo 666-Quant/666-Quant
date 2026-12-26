@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner-smoke.svg" alt="İtz4larp — quant developer" width="100%">
+  <img src="assets/banner-smoke.png" alt="İtz4larp — quant developer" width="100%">
 </div>
 
 ### About
