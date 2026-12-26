@@ -33,7 +33,7 @@ Quant developer focused on **Rust orderflow, tick/L2 data and backtesting toolin
     </td>
     <td>
       <strong>KolibriBT</strong> — event-sparse, Rust-first backtesting engine for bars, tick/L2 orderflow and options. Python API on top of a native Rust core, with parity tests and reproducible benchmarks.<br>
-      <a href="https://github.com/turgutcaibre00-svg/kolibribt">Repository</a> · <a href="https://turgutcaibre00-svg.github.io/kolibribt/">Documentation</a> · MIT
+      <a href="https://github.com/666-Quant/kolibribt">Repository</a> · <a href="https://666-Quant.github.io/kolibribt/">Documentation</a> · MIT
     </td>
   </tr>
 </table>
@@ -41,28 +41,28 @@ Quant developer focused on **Rust orderflow, tick/L2 data and backtesting toolin
 ### GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=turgutcaibre00-svg&show_icons=true&theme=dark&bg_color=0b0b0c&title_color=ededed&text_color=ededed&icon_color=a1a1a6&border_color=ffffff14&hide_border=true&include_all_commits=true&count_private=false&rank_icon=github" alt="GitHub stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=turgutcaibre00-svg&layout=compact&bg_color=0b0b0c&title_color=ededed&text_color=ededed&border_color=ffffff14&hide_border=true&langs_count=8" alt="Top languages" height="165">
+  <img src="https://github-readme-stats.vercel.app/api?username=666-Quant&show_icons=true&theme=dark&bg_color=0b0b0c&title_color=ededed&text_color=ededed&icon_color=a1a1a6&border_color=ffffff14&hide_border=true&include_all_commits=true&count_private=false&rank_icon=github" alt="GitHub stats" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=666-Quant&layout=compact&bg_color=0b0b0c&title_color=ededed&text_color=ededed&border_color=ffffff14&hide_border=true&langs_count=8" alt="Top languages" height="165">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=turgutcaibre00-svg&theme=dark&background=0b0b0c&border=ffffff14&stroke=ffffff14&ring=ededed&fire=ededed&currStreakNum=ededed&sideNums=ededed&currStreakLabel=ededed&sideLabels=a1a1a6&dates=85858b" alt="GitHub streak" height="165">
+  <img src="https://streak-stats.demolab.com?user=666-Quant&theme=dark&background=0b0b0c&border=ffffff14&stroke=ffffff14&ring=ededed&fire=ededed&currStreakNum=ededed&sideNums=ededed&currStreakLabel=ededed&sideLabels=a1a1a6&dates=85858b" alt="GitHub streak" height="165">
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=turgutcaibre00-svg&theme=github_dark" alt="GitHub profile summary" width="100%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=666-Quant&theme=github_dark" alt="GitHub profile summary" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=turgutcaibre00-svg&theme=github_dark" alt="Most commit language" height="165">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=turgutcaibre00-svg&theme=github_dark&utcOffset=3" alt="Productive time" height="165">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=666-Quant&theme=github_dark" alt="Most commit language" height="165">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=666-Quant&theme=github_dark&utcOffset=3" alt="Productive time" height="165">
 </p>
 
 ### Elsewhere
 
-- Website: [turgutcaibre00-svg.github.io](https://turgutcaibre00-svg.github.io/)
-- GitHub repositories: [github.com/turgutcaibre00-svg](https://github.com/turgutcaibre00-svg?tab=repositories)
-- Profile README: [turgutcaibre00-svg/turgutcaibre00-svg](https://github.com/turgutcaibre00-svg/turgutcaibre00-svg)
+- Website: [666-Quant.github.io](https://666-Quant.github.io/)
+- GitHub repositories: [github.com/666-Quant](https://github.com/666-Quant?tab=repositories)
+- Profile README: [666-Quant/666-Quant](https://github.com/666-Quant/666-Quant)
 
 <div align="center">
   <sub>Dark · teal · built for reading code at night</sub>
