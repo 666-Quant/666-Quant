@@ -41,12 +41,12 @@ Quant developer focused on **Rust orderflow, tick/L2 data and backtesting toolin
 ### GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=turgutcaibre00-svg&show_icons=true&theme=dark&bg_color=0b0b0c&title_color=4fb3a5&text_color=ededed&icon_color=a1a1a6&border_color=ffffff14&hide_border=true&include_all_commits=true&count_private=false&rank_icon=github" alt="GitHub stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=turgutcaibre00-svg&layout=compact&bg_color=0b0b0c&title_color=4fb3a5&text_color=ededed&border_color=ffffff14&hide_border=true&langs_count=8" alt="Top languages" height="165">
+  <img src="https://github-readme-stats.vercel.app/api?username=turgutcaibre00-svg&show_icons=true&theme=dark&bg_color=0b0b0c&title_color=ededed&text_color=ededed&icon_color=a1a1a6&border_color=ffffff14&hide_border=true&include_all_commits=true&count_private=false&rank_icon=github" alt="GitHub stats" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=turgutcaibre00-svg&layout=compact&bg_color=0b0b0c&title_color=ededed&text_color=ededed&border_color=ffffff14&hide_border=true&langs_count=8" alt="Top languages" height="165">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=turgutcaibre00-svg&theme=dark&background=0b0b0c&border=ffffff14&stroke=ffffff14&ring=4fb3a5&fire=4fb3a5&currStreakNum=ededed&sideNums=ededed&currStreakLabel=4fb3a5&sideLabels=a1a1a6&dates=85858b" alt="GitHub streak" height="165">
+  <img src="https://streak-stats.demolab.com?user=turgutcaibre00-svg&theme=dark&background=0b0b0c&border=ffffff14&stroke=ffffff14&ring=ededed&fire=ededed&currStreakNum=ededed&sideNums=ededed&currStreakLabel=ededed&sideLabels=a1a1a6&dates=85858b" alt="GitHub streak" height="165">
 </p>
 
 <p align="center">
