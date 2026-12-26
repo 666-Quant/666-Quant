@@ -1,8 +1,8 @@
 <div align="center">
   <strong>Banner seçenekleri — 01–05</strong><br>
   <sub>Beğendiğin numarayı seç; seçtiğin kalıcı banner olur.</sub>
-  <p><strong>01 · Prism Glass</strong><br>
-  <img src="assets/banner-options/01-prism.png" alt="Banner 01 — Prism Glass" width="100%"></p>
+  <p><strong>01 · Prism — Glassless</strong><br>
+  <img src="assets/banner-options/01-prism.png" alt="Banner 01 — Prism Glassless" width="100%"></p>
   <p><strong>02 · Editorial</strong><br>
   <img src="assets/banner-options/02-editorial.png" alt="Banner 02 — Editorial" width="100%"></p>
   <p><strong>03 · Orderflow Deck</strong><br>
