@@ -38,13 +38,6 @@ Quant developer focused on **Rust orderflow, tick/L2 data and backtesting toolin
   </tr>
 </table>
 
-### GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=666-Quant&show_icons=true&theme=dark&bg_color=0b0b0c&title_color=ededed&text_color=ededed&icon_color=a1a1a6&border_color=ffffff14&hide_border=true&include_all_commits=true&count_private=false&rank_icon=github" alt="GitHub stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=666-Quant&layout=compact&bg_color=0b0b0c&title_color=ededed&text_color=ededed&border_color=ffffff14&hide_border=true&langs_count=8" alt="Top languages" height="165">
-</p>
-
 ### Elsewhere
 
 - Website: [666-Quant.github.io](https://666-Quant.github.io/)
