@@ -49,10 +49,20 @@ Quant developer focused on **Rust orderflow, tick/L2 data and backtesting toolin
   <img src="https://streak-stats.demolab.com?user=turgutcaibre00-svg&theme=dark&background=0b0b0c&border=ffffff14&stroke=ffffff14&ring=4fb3a5&fire=4fb3a5&currStreakNum=ededed&sideNums=ededed&currStreakLabel=4fb3a5&sideLabels=a1a1a6&dates=85858b" alt="GitHub streak" height="165">
 </p>
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=turgutcaibre00-svg&theme=github_dark" alt="GitHub profile summary" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=turgutcaibre00-svg&theme=github_dark" alt="Most commit language" height="165">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=turgutcaibre00-svg&theme=github_dark&utcOffset=3" alt="Productive time" height="165">
+</p>
+
 ### Elsewhere
 
+- Website: [turgutcaibre00-svg.github.io](https://turgutcaibre00-svg.github.io/)
 - GitHub repositories: [github.com/turgutcaibre00-svg](https://github.com/turgutcaibre00-svg?tab=repositories)
-- Profile README: generated from the [profile repo](https://github.com/turgutcaibre00-svg/turgutcaibre00-svg)
+- Profile README: [turgutcaibre00-svg/turgutcaibre00-svg](https://github.com/turgutcaibre00-svg/turgutcaibre00-svg)
 
 <div align="center">
   <sub>Dark · teal · built for reading code at night</sub>
