@@ -1,16 +1,5 @@
 <div align="center">
-  <strong>Banner seçenekleri — 01–05</strong><br>
-  <sub>Beğendiğin numarayı seç; seçtiğin kalıcı banner olur.</sub>
-  <p><strong>01 · Prism — Glassless</strong><br>
-  <img src="assets/banner-options/01-prism.png" alt="Banner 01 — Prism Glassless" width="100%"></p>
-  <p><strong>02 · Editorial</strong><br>
-  <img src="assets/banner-options/02-editorial.png" alt="Banner 02 — Editorial" width="100%"></p>
-  <p><strong>03 · Orderflow Deck</strong><br>
-  <img src="assets/banner-options/03-orderflow.png" alt="Banner 03 — Orderflow Deck" width="100%"></p>
-  <p><strong>04 · Layered Glass</strong><br>
-  <img src="assets/banner-options/04-layered.png" alt="Banner 04 — Layered Glass" width="100%"></p>
-  <p><strong>05 · Command Center</strong><br>
-  <img src="assets/banner-options/05-command.png" alt="Banner 05 — Command Center" width="100%"></p>
+  <img src="assets/banner-smoke.png" alt="İtz4larp — quant developer" width="100%">
 </div>
 
 ### About
