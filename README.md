@@ -36,6 +36,15 @@ Quant developer focused on **Rust orderflow, tick/L2 data and backtesting toolin
       <a href="https://github.com/666-Quant/kolibribt">Repository</a> · <a href="https://666-Quant.github.io/kolibribt/">Documentation</a> · MIT
     </td>
   </tr>
+  <tr>
+    <td width="80" valign="top">
+      <img src="assets/leviathan-icon.svg" width="64" alt="Leviathan icon">
+    </td>
+    <td>
+      <strong>Leviathan</strong> — deterministic, ultra-fast pure-Rust Stage 2 execution and backtesting engine. No Python; bit-exact Stage 2 parity, tick execution, L2/options primitives, walk-forward, Monte Carlo, DSR/PBO and Gate A/B in a single binary.<br>
+      <a href="https://github.com/666-Quant/leviathan">Repository</a> · <a href="https://github.com/666-Quant/leviathan/releases/tag/v0.1.0">Release v0.1.0</a> · MIT
+    </td>
+  </tr>
 </table>
 
 ### Elsewhere
