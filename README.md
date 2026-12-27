@@ -29,7 +29,7 @@ Quant developer focused on **Rust orderflow, tick/L2 data and backtesting toolin
 <table>
   <tr>
     <td width="80" valign="top">
-      <img src="assets/kolibribt-icon.svg" width="64" alt="KolibriBT icon">
+      <img src="assets/kolibri-icon.png" width="64" alt="KolibriBT icon">
     </td>
     <td>
       <strong>KolibriBT</strong> — event-sparse, Rust-first backtesting engine for bars, tick/L2 orderflow and options. Python API on top of a native Rust core, with parity tests and reproducible benchmarks.<br>
@@ -38,7 +38,7 @@ Quant developer focused on **Rust orderflow, tick/L2 data and backtesting toolin
   </tr>
   <tr>
     <td width="80" valign="top">
-      <img src="assets/leviathan-icon.svg" width="64" alt="Leviathan icon">
+      <img src="assets/leviathan-icon.png" width="64" alt="Leviathan icon">
     </td>
     <td>
       <strong>Leviathan</strong> — deterministic, ultra-fast pure-Rust Stage 2 execution and backtesting engine. No Python; bit-exact Stage 2 parity, tick execution, L2/options primitives, walk-forward, Monte Carlo, DSR/PBO and Gate A/B in a single binary.<br>
